@@ -1,0 +1,1 @@
+The PySimpleGUI addon must be installed.
